@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.svelte-kit/
+test-results/
+playwright-report/
+*.log
+.env*
+.cache/
+# Built by the jobs and served by the site.
+public/data/*
